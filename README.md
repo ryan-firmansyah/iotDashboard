@@ -1,7 +1,6 @@
 # iotDashboard
 
 **Dashboard dinamis untuk memantau sensor tanah, suhu, cahaya, dan mengontrol aktuator (pompa) secara real-time.**  
-Proyek ini dibuat sebagai tugas **Uji Kompetensi Kejuruan (UJK) Junior Web Programmer** dengan mengimplementasikan 8 unit kompetensi.
 
 ## Fitur Utama
 
